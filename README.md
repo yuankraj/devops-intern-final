@@ -1,6 +1,6 @@
 # DevOps Intern — Final Assessment
 
-![CI Pipeline](https://github.com/<YOUR_GITHUB_USERNAME>/devops-intern-final/actions/workflows/ci.yml/badge.svg)
+![CI Pipeline](https://github.com/yuankraj/devops-intern-final/actions/workflows/ci.yml/badge.svg)
 
 | Field       | Value                  |
 |-------------|------------------------|
@@ -37,7 +37,7 @@ devops-intern-final/
 ## 1 — Git & GitHub Setup
 
 ```bash
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/devops-intern-final.git
+git clone https://github.com/yuankraj/devops-intern-final.git
 cd devops-intern-final
 python3 hello.py     # → "Hello, DevOps!"
 ```
@@ -116,8 +116,6 @@ The workflow at `.github/workflows/ci.yml` triggers on every push and pull reque
 4. Builds the Docker image
 5. Runs the Docker container
 
-**Status badge** is displayed at the top of this README.  
-After pushing to GitHub, replace `<YOUR_GITHUB_USERNAME>` in the badge URL with your actual username.
 
 View pipeline runs: **Actions** tab → **CI Pipeline**
 
@@ -218,7 +216,7 @@ docker run -d --name=grafana -p 3000:3000 grafana/grafana:latest
 
 ```bash
 # Clone the repo
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/devops-intern-final.git
+git clone https://github.com/yuankraj/devops-intern-final.git
 cd devops-intern-final
 
 # 1. Run the Python script
